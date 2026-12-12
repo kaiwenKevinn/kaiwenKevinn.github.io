@@ -34,3 +34,21 @@ redirect_from:
 Computing, Networking, Storage, and Analysis (SC), 2026.</span>
   <a href="https://arxiv.org/abs/2412.12487" target="_blank" style="display: inline-block; margin: 5px 5px 5px 0; padding: 5px 12px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 12px; font-family: 'Times New Roman', Times, serif;">📄 Paper</a>
   <a href="https://github.com/NetX-lab/Echo" target="_blank" style="display: inline-block; margin: 5px 5px 5px 0; padding: 5px 12px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 12px; font-family: 'Times New Roman', Times, serif;">💻 Code</a>
+
+<h2 style=" font-family: 'Times New Roman';">Teaching</h2>
+
+- <span style="font-family: 'Times New Roman', Times, serif;">Teaching Assistant: CSCI 3320, Fundamentals of Machine Learning, CUHK (Spring 2025 and Spring 2026)</span>
+- <span style="font-family: 'Times New Roman', Times, serif;">Teaching Assistant: CSCI 2040, Introduction to Python, CUHK (Fall 2025)</span>
+- <span style="font-family: 'Times New Roman', Times, serif;">Teaching Assistant: CSCI 3150, Introduction to Operating Systems, CUHK (Fall 2024)</span>
+
+<h2 style=" font-family: 'Times New Roman';">Academic Service</h2>
+
+- <span style="font-family: 'Times New Roman', Times, serif;">Conference Reviewer: AAAI 2026 and AAAI 2027</span>
+- <span style="font-family: 'Times New Roman', Times, serif;">Artifact Evaluation Committee: ATC 2026</span>
+
+<h2 style=" font-family: 'Times New Roman';">Selected Awards</h2>
+
+- <span style="font-family: 'Times New Roman', Times, serif;">Full Postgraduate Scholarship, CUHK (2024–2028)</span>
+- <span style="font-family: 'Times New Roman', Times, serif;">Outstanding Graduate, Nanjing University (2024)</span>
+- <span style="font-family: 'Times New Roman', Times, serif;">First-class People's Scholarship, Nanjing University (three awards)</span>
+- <span style="font-family: 'Times New Roman', Times, serif;">Outstanding Student (top 5% annually), Nanjing University (2021, 2022, 2023)</span>
