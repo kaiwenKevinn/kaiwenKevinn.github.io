@@ -9,7 +9,7 @@ redirect_from:
 
 <h2 id="biography">Biography</h2>
 
-I am a second-year Ph.D. Student at [the Department of Computer Science and Engineering](http://www.cse.cuhk.edu.hk/), [The Chinese University of Hong Kong (CUHK)](http://www.cuhk.edu.hk/), under the supervision of [Prof. Hong Xu](https://henryhxu.github.io/index.html) since Fall 2024. Before that, I received my B.Eng. degree in Software Engineering from [Nanjing University](https://www.nju.edu.cn/en/) in 2024. I am interested in system design for Machine Learning (**MLSys**), LLMs and general machine learning problems.
+I am a third-year Ph.D. Student at [the Department of Computer Science and Engineering](http://www.cse.cuhk.edu.hk/), [The Chinese University of Hong Kong (CUHK)](http://www.cuhk.edu.hk/), under the supervision of [Prof. Hong Xu](https://henryhxu.github.io/index.html) since Fall 2024. Before that, I received my B.Eng. degree in Software Engineering from [Nanjing University](https://www.nju.edu.cn/en/) in 2024. I am interested in system design for Machine Learning (**MLSys**), LLMs and general machine learning problems.
 
 <h2 id="news">Recent News</h2>
 
