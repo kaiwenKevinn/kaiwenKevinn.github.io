@@ -1,3 +1,113 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
+<script>
+  (function() {
+    var toggle = document.getElementById('theme-toggle');
+    var root = document.documentElement;
+    var metaTheme = document.getElementById('meta-theme-color');
+
+    if (toggle) {
+      toggle.addEventListener('click', function() {
+        var isDark = root.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          root.removeAttribute('data-theme');
+          if (metaTheme) metaTheme.setAttribute('content', '#ffffff');
+          try { localStorage.setItem('theme', 'light'); } catch (e) {}
+        } else {
+          root.setAttribute('data-theme', 'dark');
+          if (metaTheme) metaTheme.setAttribute('content', '#131519');
+          try { localStorage.setItem('theme', 'dark'); } catch (e) {}
+        }
+      });
+    }
+
+    // Re-measure greedy-nav once fonts and layout settle
+    function refreshGreedyNav() {
+      if (typeof window.updateNav === 'function') {
+        window.updateNav();
+      } else {
+        window.dispatchEvent(new Event('resize'));
+      }
+    }
+    window.addEventListener('load', refreshGreedyNav);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(refreshGreedyNav);
+    }
+
+    // Disable default jQuery smoothScroll on header nav links to prevent offset collision
+    if (window.jQuery) {
+      window.jQuery(function($) {
+        $('#site-nav a').off('click.smoothscroll');
+      });
+    }
+
+    var siteNav = document.getElementById('site-nav');
+    var sectionIds = [];
+    var initialLinks = document.querySelectorAll('#site-nav a[href*="#"]');
+    for (var k = 0; k < initialLinks.length; k++) {
+      var h = initialLinks[k].getAttribute('href');
+      var idx = h.indexOf('#');
+      if (idx !== -1) {
+        var sid = h.slice(idx + 1);
+        if (sid && sectionIds.indexOf(sid) === -1) sectionIds.push(sid);
+      }
+    }
+
+    // Capture-phase delegated click handler works for both visible-links and hidden-links
+    if (siteNav) {
+      siteNav.addEventListener('click', function(e) {
+        var link = e.target.closest ? e.target.closest('a[href*="#"]') : null;
+        if (!link) return;
+        var href = link.getAttribute('href');
+        var hashIdx = href.indexOf('#');
+        if (hashIdx === -1) return;
+        var targetId = href.slice(hashIdx + 1);
+        var target = document.getElementById(targetId);
+        if (target) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          var top = target.getBoundingClientRect().top + window.pageYOffset - 82;
+          window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+          history.replaceState(null, '', '#' + targetId);
+          var hiddenList = document.querySelector('#site-nav .hidden-links');
+          var navBtn = document.querySelector('#site-nav button');
+          if (hiddenList && !hiddenList.classList.contains('hidden')) {
+            hiddenList.classList.add('hidden');
+            if (navBtn) navBtn.classList.remove('close');
+          }
+        }
+      }, true);
+    }
+
+    function updateActiveSection() {
+      if (!sectionIds.length) return;
+      var scrollPos = window.pageYOffset + 115;
+      var currentId = sectionIds[0];
+      for (var i = 0; i < sectionIds.length; i++) {
+        var el = document.getElementById(sectionIds[i]);
+        if (el && el.offsetTop <= scrollPos) {
+          currentId = sectionIds[i];
+        }
+      }
+      if ((window.innerHeight + window.pageYOffset) >= document.body.offsetHeight - 20) {
+        currentId = sectionIds[sectionIds.length - 1];
+      }
+      var allLinks = document.querySelectorAll('#site-nav a[href*="#"]');
+      for (var j = 0; j < allLinks.length; j++) {
+        var href = allLinks[j].getAttribute('href');
+        if (href && href.slice(href.indexOf('#') + 1) === currentId) {
+          allLinks[j].classList.add('is-active');
+        } else {
+          allLinks[j].classList.remove('is-active');
+        }
+      }
+    }
+
+    if (sectionIds.length && document.getElementById(sectionIds[0])) {
+      window.addEventListener('scroll', updateActiveSection, { passive: true });
+      window.addEventListener('load', updateActiveSection);
+      updateActiveSection();
+    }
+  })();
+</script>
 
 {% include analytics.html %}

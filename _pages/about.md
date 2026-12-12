@@ -5,50 +5,153 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
-
 ---
 
-<h2 style=" font-family: 'Times New Roman';">Biography</h2>
+<h2 id="biography">Biography</h2>
 
-<span style="font-family: 'Times New Roman', Times, serif;">I am a second-year Ph.D. Student at [the Department of Computer Science and Engineering](http://www.cse.cuhk.edu.hk/), [The Chinese University of Hong Kong (CUHK)](http://www.cuhk.edu.hk/), under the supervision of [Prof. Hong Xu](https://henryhxu.github.io/index.html) since Fall 2024. Before that, I received my B.Eng. degree in Software Engineering from [Nanjing University](https://www.nju.edu.cn/en/) in 2024. I am interested in system design for Machine Learning (**MLSys**), LLMs and general machine learning problems.</span>
+I am a second-year Ph.D. Student at [the Department of Computer Science and Engineering](http://www.cse.cuhk.edu.hk/), [The Chinese University of Hong Kong (CUHK)](http://www.cuhk.edu.hk/), under the supervision of [Prof. Hong Xu](https://henryhxu.github.io/index.html) since Fall 2024. Before that, I received my B.Eng. degree in Software Engineering from [Nanjing University](https://www.nju.edu.cn/en/) in 2024. I am interested in system design for Machine Learning (**MLSys**), LLMs and general machine learning problems.
 
-<h2 style=" font-family: 'Times New Roman';">Recent News</h2>
-- [07/2026] <span style="font-family: 'Times New Roman', Times, serif; color:purple;">[Echo](https://arxiv.org/abs/2412.12487) is accepted to [SC 26](https://sc26.supercomputing.org/)</span>
-- [04/2026] <span style="font-family: 'Times New Roman', Times, serif; color:purple;">[ReasonCache](https://arxiv.org/abs/2507.21433) is accepted to [IEEE/ACM IWQoS 26](https://iwqos2026.ieee-iwqos.org/)</span>
-- [08/2024] <span style="font-family: 'Times New Roman', Times, serif; color:purple;">I Join CUHK CSE as a Ph.D. Student. New Journey Starts!</span>
-- [06/2024] <span style="font-family: 'Times New Roman', Times, serif; color:purple;">I Graduate from Nanjing University(NJU) as an Outstanding Graduate.  </span>
-- [05/2024] <span style="font-family: 'Times New Roman', Times, serif; color:purple;">I Finish the 6-Month Internship in MSRA</span>.
+<h2 id="news">Recent News</h2>
 
-<h2 style=" font-family: 'Times New Roman';">Publication</h2>
+<ul class="news-list">
+  <li class="news-item">
+    <span class="news-date">[12/2026]</span>
+    <span class="news-body"><a href="https://arxiv.org/abs/2606.03077" target="_blank" rel="noopener">Libra</a> is accepted to <span class="news-venue"><a href="https://www.usenix.org/conference/nsdi27" target="_blank" rel="noopener">NSDI 27</a></span>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-date">[07/2026]</span>
+    <span class="news-body"><a href="https://arxiv.org/abs/2412.12487" target="_blank" rel="noopener">Echo</a> is accepted to <span class="news-venue"><a href="https://sc26.supercomputing.org/" target="_blank" rel="noopener">SC 26</a></span>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-date">[04/2026]</span>
+    <span class="news-body"><a href="https://arxiv.org/abs/2507.21433" target="_blank" rel="noopener">ReasonCache</a> is accepted to <span class="news-venue"><a href="https://iwqos2026.ieee-iwqos.org/" target="_blank" rel="noopener">IEEE/ACM IWQoS 26</a></span>.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-date">[08/2024]</span>
+    <span class="news-body">I join CUHK CSE as a Ph.D. Student. New journey starts!</span>
+  </li>
+  <li class="news-item">
+    <span class="news-date">[06/2024]</span>
+    <span class="news-body">I graduate from Nanjing University (NJU) as an Outstanding Graduate.</span>
+  </li>
+  <li class="news-item">
+    <span class="news-date">[05/2024]</span>
+    <span class="news-body">I finish the 6-month internship in MSRA.</span>
+  </li>
+</ul>
 
-- <span style="font-family: 'Times New Roman', Times, serif;"><strong>Kaiwen Chen</strong>, Xin Tan, Jingzong Li, Hong Xu. <a href="https://arxiv.org/abs/2606.03077" target="_blank">"Libra: Efficient Resource Management for Agentic RL Post-Training"</a>, in arXiv Preprint, June 2026.</span>
-  <a href="https://arxiv.org/abs/2606.03077" target="_blank" style="display: inline-block; margin: 5px 5px 5px 0; padding: 5px 12px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 12px; font-family: 'Times New Roman', Times, serif;">📄 Paper</a>
-  <a href="https://github.com/NetX-lab/Libra/tree/main" target="_blank" style="display: inline-block; margin: 5px 5px 5px 0; padding: 5px 12px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 12px; font-family: 'Times New Roman', Times, serif;">💻 Code</a>
+<h2 id="publications">Publications</h2>
 
+<ul class="pub-list">
+  <li class="pub-item">
+    <div class="pub-title">
+      <a href="https://arxiv.org/abs/2606.03077" target="_blank" rel="noopener">Monza: Causality-Guided Scheduling and Resource Coordination for Agentic RL Post-Training</a>
+    </div>
+    <div class="pub-authors">
+      <span class="author-self">Kaiwen Chen</span>, Xin Tan, Jingzong Li, Zhi Zhou, Cen Li, Jiang Liu, Jie Meng, Jiazhi Jiang, Hong Xu
+    </div>
+    <div class="pub-venue-row">
+      <span><span class="pub-venue">24th USENIX Symposium on Networked Systems Design and Implementation</span> (<span class="pub-venue-abbr">NSDI '27</span>)</span>
+      <span class="pub-links">
+        <!-- <a class="pub-link" href="https://arxiv.org/abs/2606.03077" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i>Paper</a> -->
+        <a class="pub-link" href="https://github.com/NetX-lab/Libra/tree/main" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
+      </span>
+    </div>
+  </li>
 
-- <span style="font-family: 'Times New Roman', Times, serif;"><strong>Kaiwen Chen</strong>, Xin Tan, Minchen Yu, Jingzong Li, Hong Xu. <a href="https://arxiv.org/abs/2507.21433" target="_blank">"ReasonCache: Accelerating Large Reasoning Model Serving through KV Cache Sharing"</a>, IEEE/ACM International Symposium on Quality of Service (IWQoS), 2026</span>
-  <a href="https://arxiv.org/abs/2507.21433" target="_blank" style="display: inline-block; margin: 5px 5px 5px 0; padding: 5px 12px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 12px; font-family: 'Times New Roman', Times, serif;">📄 Paper</a>
+  <li class="pub-item">
+    <div class="pub-title">
+      <a href="https://arxiv.org/abs/2507.21433" target="_blank" rel="noopener">ReasonCache: Accelerating Large Reasoning Model Serving through KV Cache Sharing</a>
+    </div>
+    <div class="pub-authors">
+      <span class="author-self">Kaiwen Chen</span>, Xin Tan, Minchen Yu, Jingzong Li, Hong Xu
+    </div>
+    <div class="pub-venue-row">
+      <span><span class="pub-venue">IEEE/ACM International Symposium on Quality of Service</span> (<span class="pub-venue-abbr">IWQoS '26</span>)</span>
+      <span class="pub-links">
+        <a class="pub-link" href="https://arxiv.org/abs/2507.21433" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i>Paper</a>
+      </span>
+    </div>
+  </li>
 
+  <li class="pub-item">
+    <div class="pub-title">
+      <a href="https://arxiv.org/abs/2412.12487" target="_blank" rel="noopener">Scalable and Efficient Simulation of LLM Training</a>
+    </div>
+    <div class="pub-authors">
+      Yicheng Feng, Kin Hang Sew, Yuetao Chen, <span class="author-self">Kaiwen Chen</span>, Jingzong Li, Tianyuan Wu, Zheng Zhou, Peng Cheng, Chuan Wu, Wei Wang, Tsung-Yi Ho, Hong Xu
+    </div>
+    <div class="pub-venue-row">
+      <span><span class="pub-venue">International Conference for High Performance Computing, Networking, Storage, and Analysis</span> (<span class="pub-venue-abbr">SC '26</span>)</span>
+      <span class="pub-links">
+        <a class="pub-link" href="https://arxiv.org/abs/2412.12487" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i>Paper</a>
+        <a class="pub-link" href="https://github.com/NetX-lab/Echo" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
+      </span>
+    </div>
+  </li>
+</ul>
 
-- <span style="font-family: 'Times New Roman', Times, serif;">Yicheng Feng, Kin Hang Sew, Yuetao Chen,  <strong>Kaiwen Chen</strong>, Jingzong Li, Tianyuan Wu, Zheng Zhou, Peng Cheng, Chuan Wu, Wei Wang, Tsung-Yi Ho, Hong Xu. <a href="https://arxiv.org/abs/2412.12487" target="_blank">"Scalable and Efficient Simulation of LLM Training"</a>, International Conference for High Performance
-Computing, Networking, Storage, and Analysis (SC), 2026.</span>
-  <a href="https://arxiv.org/abs/2412.12487" target="_blank" style="display: inline-block; margin: 5px 5px 5px 0; padding: 5px 12px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 12px; font-family: 'Times New Roman', Times, serif;">📄 Paper</a>
-  <a href="https://github.com/NetX-lab/Echo" target="_blank" style="display: inline-block; margin: 5px 5px 5px 0; padding: 5px 12px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 12px; font-family: 'Times New Roman', Times, serif;">💻 Code</a>
+<h2 id="teaching">Teaching</h2>
 
-<h2 style=" font-family: 'Times New Roman';">Teaching</h2>
+<ul class="academic-list">
+  <li>
+    <div class="item-row">
+      <span><span class="item-role">Teaching Assistant:</span> CSCI 3170, Introduction to Database Systems</span>
+      <span class="item-meta">CUHK</span>
+    </div>
+  </li>
+  <li>
+    <div class="item-row">
+      <span><span class="item-role">Teaching Assistant:</span> CSCI 3320, Fundamentals of Machine Learning</span> for 2 terms
+      <span class="item-meta">CUHK</span>
+    </div>
+  </li>
+  <li>
+    <div class="item-row">
+      <span><span class="item-role">Teaching Assistant:</span> CSCI 2040, Introduction to Python</span>
+      <span class="item-meta">CUHK</span>
+    </div>
+  </li>
+  <li>
+    <div class="item-row">
+      <span><span class="item-role">Teaching Assistant:</span> CSCI 3150, Introduction to Operating Systems</span>
+      <span class="item-meta">CUHK</span>
+    </div>
+  </li>
+</ul>
 
-- <span style="font-family: 'Times New Roman', Times, serif;">Teaching Assistant: CSCI 3320, Fundamentals of Machine Learning, CUHK (Spring 2025 and Spring 2026)</span>
-- <span style="font-family: 'Times New Roman', Times, serif;">Teaching Assistant: CSCI 2040, Introduction to Python, CUHK (Fall 2025)</span>
-- <span style="font-family: 'Times New Roman', Times, serif;">Teaching Assistant: CSCI 3150, Introduction to Operating Systems, CUHK (Fall 2024)</span>
+<h2 id="service">Academic Service</h2>
 
-<h2 style=" font-family: 'Times New Roman';">Academic Service</h2>
+<ul class="academic-list">
+  <li><span class="item-role">Conference Reviewer:</span> AAAI 2026 and AAAI 2027</li>
+  <li><span class="item-role">Artifact Evaluation Committee:</span> ATC 2026</li>
+</ul>
 
-- <span style="font-family: 'Times New Roman', Times, serif;">Conference Reviewer: AAAI 2026 and AAAI 2027</span>
-- <span style="font-family: 'Times New Roman', Times, serif;">Artifact Evaluation Committee: ATC 2026</span>
+<h2 id="awards">Selected Awards</h2>
 
-<h2 style=" font-family: 'Times New Roman';">Selected Awards</h2>
-
-- <span style="font-family: 'Times New Roman', Times, serif;">Full Postgraduate Scholarship, CUHK (2024–2028)</span>
-- <span style="font-family: 'Times New Roman', Times, serif;">Outstanding Graduate, Nanjing University (2024)</span>
-- <span style="font-family: 'Times New Roman', Times, serif;">First-class People's Scholarship, Nanjing University (three awards)</span>
-- <span style="font-family: 'Times New Roman', Times, serif;">Outstanding Student (top 5% annually), Nanjing University (2021, 2022, 2023)</span>
+<ul class="academic-list">
+  <li>
+    <div class="item-row">
+      <span>Full Postgraduate Scholarship, CUHK</span>
+      <span class="item-meta">2024–2028</span>
+    </div>
+  </li>
+  <li>
+    <div class="item-row">
+      <span>Outstanding Graduate, Nanjing University</span>
+      <span class="item-meta">2024</span>
+    </div>
+  </li>
+  <li>
+    <div class="item-row">
+      <span>People's Scholarship, Nanjing University</span>
+      <span class="item-meta">2021, 2022, 2023</span>
+    </div>
+  </li>
+  <li>
+    <div class="item-row">
+      <span>Outstanding Student (top 5% annually), Nanjing University</span>
+      <span class="item-meta">2021, 2022, 2023</span>
+    </div>
+  </li>
+</ul>
