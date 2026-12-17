@@ -91,6 +91,25 @@ I am a third-year Ph.D. Student at [the Department of Computer Science and Engin
   </li>
 </ul>
 
+<h2 id="education">Education</h2>
+
+<ul class="edu-list">
+  <li>
+    <div class="edu-header">
+      <span><span class="edu-inst">The Chinese University of Hong Kong</span><span class="edu-loc">, Hong Kong SAR, China</span></span>
+      <span class="edu-date">Aug. 2024 – Present</span>
+    </div>
+    <div class="edu-degree">Ph.D. in Computer Science and Engineering (Advisor: <a href="https://henryhxu.github.io/index.html" target="_blank" rel="noopener">Prof. Hong Xu</a>)</div>
+  </li>
+  <li>
+    <div class="edu-header">
+      <span><span class="edu-inst">Nanjing University</span><span class="edu-loc">, Nanjing, China</span></span>
+      <span class="edu-date">Sep. 2020 – Jun. 2024</span>
+    </div>
+    <div class="edu-degree">B.Eng. in Software Engineering</div>
+  </li>
+</ul>
+
 <h2 id="teaching">Teaching</h2>
 
 <ul class="academic-list">
@@ -102,7 +121,7 @@ I am a third-year Ph.D. Student at [the Department of Computer Science and Engin
   </li>
   <li>
     <div class="item-row">
-      <span><span class="item-role">Teaching Assistant:</span> CSCI 3320, Fundamentals of Machine Learning</span> for 2 terms
+      <span><span class="item-role">Teaching Assistant:</span> CSCI 3320, Fundamentals of Machine Learning for 2 terms</span>
       <span class="item-meta">CUHK</span>
     </div>
   </li>
