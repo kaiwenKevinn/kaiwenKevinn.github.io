@@ -36,7 +36,7 @@ I am a third-year Ph.D. Student at [the Department of Computer Science and Engin
   </li>
   <li class="news-item">
     <span class="news-date">[05/2024]</span>
-    <span class="news-body">I finish the 6-month internship in MSRA.</span>
+    <span class="news-body">I finish the 6-month internship in Microsoft Research Asia.</span>
   </li>
 </ul>
 
